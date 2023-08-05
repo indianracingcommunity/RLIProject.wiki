@@ -18,11 +18,11 @@
 ## What are the options available to solve the issue?
 1. [Change the permissions of the storage folder](https://stackoverflow.com/questions/48619445/permission-denied-error-using-laravel-docker) and its children to be owned by `www-data:www-data`.
 1. [Change the root user](https://stackoverflow.com/questions/68872388/laravel-and-docker-permission-issue-cant-save-files) of the service in the Dockerfile for PHP-FPM to be www-data.
-1. [Add www-data to the root group](https://medium.com/@diegohquintale/solve-permission-denied-error-while-using-a-dockerized-php-environment-7790df72fc62)
+1. [Add www-data to the root group](https://medium.com/@diegohquintale/solve-permission-denied-error-while-using-a-dockerized-php-environment-7790df72fc62).
 1. [Change the user](https://github.com/aschmelyun/docker-compose-laravel/blob/main/dockerfiles/php.dockerfile) within the PHP-FPM configuration to be root.
 
 ## What solved the issue?
-- Configuring the user:group to `root:root` resolved the issue. Refer to [this commit](https://github.com/indianracingcommunity/RLIProject/commit/fc33e36bf652471886a8ac554573b4c48aace875)
+- Configuring the user:group to `root:root` resolved the issue. Refer to [this commit](https://github.com/indianracingcommunity/RLIProject/commit/fc33e36bf652471886a8ac554573b4c48aace875).
 - However, according to a [forum on Linode](https://www.linode.com/community/questions/11572/should-php-run-as-www-data-or-as-the-user-who-owns-the-website), this poses potential security risks. We will look for more secure alternatives in the future.
 
 ### References
