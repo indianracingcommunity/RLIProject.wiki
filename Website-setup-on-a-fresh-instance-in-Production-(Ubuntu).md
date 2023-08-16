@@ -1,0 +1,6 @@
+1. Clone the repository: `git clone https://github.com/indianracingcommunity/RLIProject.git`
+1. Copy .env from a trusted source (or Create) meant for Prod: `scp -i <ssh_private_key>.pem <local_user>/RLIProject/.env <prod_user>@<prod_host>:~/RLIProject/`
+1. Copy / (Download & Unzip) the production database in setup/prod.
+1. Run the setup script [**DO NOT RUN AS ROOT**], (*Assuming you are in the root directory of the project*): `./build/prod/first_time_setup_ubuntu.sh`
+
+Note: Shell script changes in build/prod will be required for different OS
