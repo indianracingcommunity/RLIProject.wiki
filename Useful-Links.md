@@ -3,6 +3,7 @@
 * [Laravel Security](https://laravel.com/docs/6.x/authentication)
 * [Eloquent ORM](https://laravel.com/docs/6.x/eloquent)
 * [Laravel Testing](https://laravel.com/docs/6.x/testing)
+* [Custom Validation Rules](https://laravel.com/docs/6.x/validation#custom-validation-rules)
 * [APP_KEY: `php artisan key:generate`](https://tighten.com/insights/app-key-and-you/)
 
 ## MySQL (MariaDB)
@@ -14,6 +15,14 @@
 * [Sign-on Authentication mode](https://docs.phpmyadmin.net/en/latest/setup.html#auth-signon)
 * [Add Base64 user config through environment variable](https://docs.phpmyadmin.net/en/latest/setup.html#envvar-PMA_USER_CONFIG_BASE64)
 * [Config examples](https://docs.phpmyadmin.net/en/latest/config.html#config-examples)
+
+## Packages being used
+* [intervention/image](https://github.com/Intervention/image)
+* [kanalumaddela/laravel-steam-login](https://github.com/kanalumaddela/laravel-steam-login)
+* [laravel-notification-channels/discord](https://github.com/laravel-notification-channels/discord)
+* [socialiteproviders/discord](https://github.com/SocialiteProviders/Discord)
+* [spatie/laravel-activitylog](https://github.com/spatie/laravel-activitylog)
+* [thiagoalessio/tesseract_ocr](https://github.com/thiagoalessio/tesseract-ocr-for-php)
 
 ## Setup guides
 * [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-22-04)
