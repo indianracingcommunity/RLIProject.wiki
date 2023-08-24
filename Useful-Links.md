@@ -24,5 +24,6 @@
 * [spatie/laravel-activitylog](https://github.com/spatie/laravel-activitylog)
 * [thiagoalessio/tesseract_ocr](https://github.com/thiagoalessio/tesseract-ocr-for-php)
 
-## Setup guides
-* [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-22-04)
+## Guides
+* [Docker setup](https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-22-04)
+* [Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions)
