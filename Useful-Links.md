@@ -5,6 +5,7 @@
 * [Laravel Testing](https://laravel.com/docs/6.x/testing)
 * [Custom Validation Rules](https://laravel.com/docs/6.x/validation#custom-validation-rules)
 * [APP_KEY: `php artisan key:generate`](https://tighten.com/insights/app-key-and-you/)
+* [Laravel Artisan Cache commands](https://dev.to/kenfai/laravel-artisan-cache-commands-explained-41e1)
 
 ## MySQL (MariaDB)
 * [Privileges Provided](https://dev.mysql.com/doc/refman/8.0/en/privileges-provided.html)
@@ -23,6 +24,11 @@
 * [socialiteproviders/discord](https://github.com/SocialiteProviders/Discord)
 * [spatie/laravel-activitylog](https://github.com/spatie/laravel-activitylog)
 * [thiagoalessio/tesseract_ocr](https://github.com/thiagoalessio/tesseract-ocr-for-php)
+* [ifsnop/mysqldump-php](https://github.com/ifsnop/mysqldump-php)
+* [masbug/flysystem-google-drive-ext: 1.x](https://github.com/masbug/flysystem-google-drive-ext/tree/1.x)
+
+## API Docs
+* [Google PHP API Client](https://github.com/googleapis/google-api-php-client)
 
 ## Guides
 * [Docker setup](https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-22-04)
