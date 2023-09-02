@@ -33,3 +33,4 @@
 ## Guides
 * [Docker setup](https://www.digitalocean.com/community/tutorials/how-to-install-and-set-up-laravel-with-docker-compose-on-ubuntu-22-04)
 * [Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions)
+* [File upload common pitfalls](https://www.php.net/manual/en/features.file-upload.common-pitfalls.php)
